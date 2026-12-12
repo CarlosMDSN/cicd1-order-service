@@ -1,3 +1,4 @@
+
 ## Lab 7 – Dockerising Catalog and Order
 
 ### 1. Why must Maven package run before docker build?
@@ -38,3 +39,6 @@ Product Name: Laptop
 Product Price: 999.99
 
 The product was successfully retrieved after running docker compose down followed by docker compose up -d.
+
+## SQL & Normalisation Lab
+final db<>fiddle session: https://dbfiddle.uk/gCaPxy_7
